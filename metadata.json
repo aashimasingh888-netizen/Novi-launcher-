@@ -1,0 +1,6 @@
+{
+  "name": "Nova Launcher",
+  "description": "Native Android home launcher with instant OS-inspired experiences, Theme DNA engine, Live Preview, Icon Studio, Widget Studio, and private backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

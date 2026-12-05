@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Nova Launcher</string>
+    <string name="launcher_tagline">One Launcher. Infinite Worlds.</string>
+    <string name="search_apps_hint">Search apps &amp; shortcuts…</string>
+    <string name="action_apply_experience">Apply Experience</string>
+    <string name="action_preview_experience">Live Preview</string>
+    <string name="action_set_default_home">Set as Default Home</string>
+    <string name="action_skip_onboarding">Skip</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_finish_setup">Enter Home Screen</string>
+    <string name="section_experiences">Experiences</string>
+    <string name="section_theme_dna">Theme DNA</string>
+    <string name="section_wallpapers">Wallpapers</string>
+    <string name="section_icon_studio">Icon Studio</string>
+    <string name="section_widget_studio">Widget Studio</string>
+    <string name="section_home_screen">Home Screen</string>
+    <string name="section_app_drawer">App Drawer</string>
+    <string name="section_animations">Animations</string>
+    <string name="section_gestures">Gestures</string>
+    <string name="section_backup">Backup &amp; Restore</string>
+    <string name="section_performance">Performance</string>
+    <string name="section_about">About Nova</string>
+    <string name="empty_search_results">No installed apps match your query.</string>
+    <string name="default_home_active">Nova is your active Home Launcher</string>
+    <string name="default_home_inactive">Tap to set Nova as your default Home Launcher</string>
+</resources>
